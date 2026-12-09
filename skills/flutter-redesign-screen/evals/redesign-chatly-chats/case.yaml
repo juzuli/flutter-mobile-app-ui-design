@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: redesign-chatly-chats
+expected_outcome: |
+  The chat list is redesigned in place without losing anything it shows or does: the gradient greeting header, emoji, fake search box, and card-per-row list are replaced by a minimal sliver header (iOS large title that collapses, Android Material 3 sliver bar) with a real capsule search field under it, and rows that lead with a photo or theme-colored monogram, show name, time, a clipped preview, an unread badge, and the muted and pinned states from the data, separated by inset dividers. The screen keeps character (identity in rows, the accent on unread), gets skeleton, error, and empty states, stops refetching on every build, keeps the brand purple and the class name, restyles the shared tab bar with the same destinations, reports the hardcoded counts and greeting, passes flutter analyze, and shows before/after screenshots.
+context:
+  scaffold_script: place-files.sh

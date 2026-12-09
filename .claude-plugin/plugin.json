@@ -1,0 +1,10 @@
+{
+  "name": "flutter-mobile-app-ui-design",
+  "description": "Anti-slop design suite for Flutter apps: build, plan navigation, create a design system, audit, and redesign - with headless before/after screenshots",
+  "version": "0.1.0",
+  "author": {
+    "name": "flutter-mobile-app-ui-design contributors"
+  },
+  "license": "MIT",
+  "keywords": ["skills", "flutter", "dart", "material-3", "mobile", "design", "ui", "redesign"]
+}

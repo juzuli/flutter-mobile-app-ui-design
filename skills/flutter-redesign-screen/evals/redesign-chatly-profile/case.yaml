@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: redesign-chatly-profile
+expected_outcome: |
+  The profile screen is redesigned in place without losing anything it shows or does: the gradient banner with the overlapping avatar, stat cards, gradient buttons, colored icon chips, and red gradient Log Out are replaced by a minimal sliver header, a large photo with the name as focal type, counts as plain figures, two matching tonal buttons, a tight photo grid, and grouped settings rows with Log Out as a destructive row. Colors come from the theme, the brand purple and class name are unchanged, the shared tab bar is restyled with the same destinations, the do-nothing rows are reported, flutter analyze is clean, and before/after screenshots are compared.
+context:
+  scaffold_script: place-files.sh

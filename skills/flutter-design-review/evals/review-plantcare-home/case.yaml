@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: review-plantcare-home
+expected_outcome: |
+  A design review report for the home screen with numbered findings rated by impact, each backed by evidence (code lines or rendered screenshots), a Design Score and an AI Slop Score as letters with the arithmetic shown, the screen rendered (light/dark/large text) and actually looked at, a design-baseline.json written, and no changes to the app's lib/ code.
+context:
+  scaffold_script: place-files.sh

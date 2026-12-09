@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: redesign-chatly-conversation
+expected_outcome: |
+  The conversation screen is redesigned in place without losing anything it shows or does: the gradient app bar and gradient, shadowed bubbles are replaced by a minimal header with the contact's photo and name (glass buttons and a soft fade on iOS, a Material 3 app bar on Android), theme-colored bubbles on two sides with grouped runs, times inside the bubbles, day separators, a list that opens at the newest message, and a keyboard-aware pill message bar whose send button is not active when empty. Colors come from the theme, the brand purple and the class and constructor are unchanged, the always-online status and print-only send are reported, flutter analyze is clean, and before/after screenshots include the keyboard open.
+context:
+  scaffold_script: place-files.sh

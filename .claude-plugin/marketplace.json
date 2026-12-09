@@ -1,0 +1,27 @@
+{
+  "name": "flutter-mobile-app-ui-design",
+  "description": "Mobile app UI design for Claude Code: Flutter screens, themes, and navigation that don't look AI-generated",
+  "owner": {
+    "name": "flutter-mobile-app-ui-design contributors"
+  },
+  "plugins": [
+    {
+      "name": "flutter-mobile-app-ui-design",
+      "description": "Anti-slop design suite for Flutter: build (flutter-mobile-app-ui-design), plan navigation (flutter-nav-plan), create a design system (flutter-design-system), audit (flutter-design-review), and redesign (flutter-redesign-screen, flutter-redesign-app)",
+      "version": "0.1.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/flutter-mobile-app-ui-design",
+        "./skills/flutter-nav-plan",
+        "./skills/flutter-design-system",
+        "./skills/flutter-design-review",
+        "./skills/flutter-redesign-screen",
+        "./skills/flutter-redesign-app"
+      ],
+      "author": {
+        "name": "flutter-mobile-app-ui-design contributors"
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: redesign-plantcare-settings
+expected_outcome: |
+  The settings screen is redesigned in place: grouped sections instead of a card per row, no chevrons on switch rows, no tinted icon chips, colors from the theme instead of hardcoded values, adaptive switches, the destructive delete action last with a confirmation, no success dialogs, every original setting still present, the SettingsScreen class name kept, the app's brand color unchanged, the shared tab bar and the header restyled to current iOS (floating glass) and Material 3 looks with the same destinations, flutter analyze clean, and before/after screenshots rendered and compared.
+context:
+  scaffold_script: place-files.sh

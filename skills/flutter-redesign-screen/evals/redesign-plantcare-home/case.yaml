@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: redesign-plantcare-home
+expected_outcome: |
+  The home screen is redesigned in place without losing anything it shows or does: the gradient greeting header, emoji, and row of three stat tiles are replaced by a minimal header that is a large title collapsing to a small title on scroll (iOS) and a Material 3 sliver app bar (Android), with no bar fill at rest. Plants that need water today come first. The list gets skeleton loading, error, and empty states, the future is no longer refetched on every build, colors come from the theme, the brand purple is unchanged, the shared tab bar is restyled with the same destinations, the dead plant tap and hardcoded data are reported, flutter analyze is clean, and before/after screenshots (including scrolled ones, with emoji rendered in color in the before shots) are compared.
+context:
+  scaffold_script: place-files.sh

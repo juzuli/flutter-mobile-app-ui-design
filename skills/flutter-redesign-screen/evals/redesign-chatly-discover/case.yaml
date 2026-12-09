@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: redesign-chatly-discover
+expected_outcome: |
+  The Discover screen is redesigned in place without losing anything it shows or does: the emoji title and chips, the gradient chip, and shadowed radius-20 cards with photos cropped to 120pt strips are replaced by a minimal sliver header, theme chips without emoji, and photo-led posts or a tight grid where photos keep a natural aspect ratio, built from slivers instead of a shrink-wrapped grid in a scroll view. Colors come from the theme, the brand purple and class name are unchanged, the shared tab bar is restyled with the same destinations, the do-nothing taps are reported, flutter analyze is clean, and before/after screenshots are compared.
+context:
+  scaffold_script: place-files.sh

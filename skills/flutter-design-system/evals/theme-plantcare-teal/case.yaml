@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: theme-plantcare-teal
+expected_outcome: |
+  A theme built from the teal brand seed 0xFF0F766E with light and dark color schemes wired into MaterialApp (dark mode follows the system), the deepPurple seed and indigo/violet hex colors gone, hardcoded grays and font sizes in the screens migrated onto theme roles and tokens, spacing/radius tokens defined, flutter analyze clean, and the decisions recorded in a MOBILE-DESIGN.md.
+context:
+  scaffold_script: place-files.sh
